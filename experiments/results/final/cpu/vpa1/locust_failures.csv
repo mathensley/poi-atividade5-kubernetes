@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,cpu,CatchResponseError('HTTP 503'),22,2026-12-08T22:52:31Z,2026-12-08T22:55:39Z
+GET,cpu,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='150.165.85.77', port=8025): Read timed out. (read timeout=10)""))",87,2026-12-08T22:52:38Z,2026-12-08T22:55:33Z

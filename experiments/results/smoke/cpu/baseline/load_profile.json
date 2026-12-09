@@ -1,0 +1,38 @@
+{
+  "app": "cpu",
+  "start_epoch": 1796768152.2947345,
+  "pacing_s": 3.0,
+  "smoke": true,
+  "stages": [
+    {
+      "name": "low",
+      "start_s": 0,
+      "end_s": 10,
+      "users": 1
+    },
+    {
+      "name": "medium",
+      "start_s": 10,
+      "end_s": 20,
+      "users": 3
+    },
+    {
+      "name": "high",
+      "start_s": 20,
+      "end_s": 35,
+      "users": 8
+    },
+    {
+      "name": "low_return",
+      "start_s": 35,
+      "end_s": 45,
+      "users": 1
+    },
+    {
+      "name": "recovery",
+      "start_s": 45,
+      "end_s": 55,
+      "users": 0
+    }
+  ]
+}

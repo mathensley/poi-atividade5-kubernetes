@@ -1,0 +1,7 @@
+{
+  "app": "cpu",
+  "scenario": "baseline",
+  "smoke": false,
+  "clock_offset_vm_minus_windows_s": 3.6182427406311035,
+  "planned_duration_s": 480
+}

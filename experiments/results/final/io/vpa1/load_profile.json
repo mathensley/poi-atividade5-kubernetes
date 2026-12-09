@@ -1,0 +1,38 @@
+{
+  "app": "io",
+  "start_epoch": 1796775631.6207209,
+  "pacing_s": 3.0,
+  "smoke": false,
+  "stages": [
+    {
+      "name": "low",
+      "start_s": 0,
+      "end_s": 90,
+      "users": 1
+    },
+    {
+      "name": "medium",
+      "start_s": 90,
+      "end_s": 180,
+      "users": 3
+    },
+    {
+      "name": "high",
+      "start_s": 180,
+      "end_s": 360,
+      "users": 8
+    },
+    {
+      "name": "low_return",
+      "start_s": 360,
+      "end_s": 420,
+      "users": 1
+    },
+    {
+      "name": "recovery",
+      "start_s": 420,
+      "end_s": 480,
+      "users": 0
+    }
+  ]
+}

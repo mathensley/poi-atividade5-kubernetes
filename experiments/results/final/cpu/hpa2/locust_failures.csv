@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,cpu,"ConnectTimeoutError(<HTTPConnection(host='150.165.85.77', port=8025) at 0x21e7c212540>, 'Connection to 150.165.85.77 timed out. (connect timeout=10)')",1,2026-12-08T22:46:08Z,2026-12-08T22:46:08Z
+GET,cpu,"ReadTimeout(ReadTimeoutError(""HTTPConnectionPool(host='150.165.85.77', port=8025): Read timed out. (read timeout=10)""))",8,2026-12-08T22:45:37Z,2026-12-08T22:46:06Z
+GET,cpu,"ConnectTimeoutError(<HTTPConnection(host='150.165.85.77', port=8025) at 0x21e7c211790>, 'Connection to 150.165.85.77 timed out. (connect timeout=10)')",1,2026-12-08T22:46:08Z,2026-12-08T22:46:08Z
