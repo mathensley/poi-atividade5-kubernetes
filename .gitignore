@@ -12,3 +12,14 @@ kubeconfig*
 id_ed25519*
 id_rsa*
 *.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode
+
+# Arquivos temporários
+*.zip
