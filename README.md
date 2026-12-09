@@ -54,3 +54,27 @@ Em ambos os modos, o script consulta o endpoint `/health` e o endpoint funcional
 - I/O: `http://150.165.85.77:8225/io?mb=20`
 
 Os três endpoints funcionais retornaram HTTP 200 nos testes. Os três Deployments estavam disponíveis e os Pods em execução, sem reinicializações, na verificação final. As URLs dependem da disponibilidade da infraestrutura do laboratório.
+
+# Provisionamento automático de recursos
+
+Nesta parte, utilizamos o cluster Kubernetes configurado anteriormente para avaliar mecanismos de provisionamento horizontal (HPA) e vertical (VPA) de recursos.
+
+Foram definidas duas políticas de HPA e duas políticas de VPA para cada uma das três aplicações, além de uma configuração de baseline, totalizando 15 cenários experimentais.
+
+Utilizamos o Metrics Server para a coleta das métricas de utilização de recursos e o Locust para a geração de carga. A preparação do ambiente, a execução dos experimentos, a coleta de métricas e o processamento dos resultados foram automatizados por meio de scripts em Python.
+
+## Organização dos arquivos
+
+- `autoscaling/hpa/`: manifestos das políticas de provisionamento horizontal.
+- `autoscaling/vpa/`: manifestos das políticas de provisionamento vertical.
+- `experiments/`: scripts utilizados nos testes de carga, coleta e análise das métricas.
+- `experiments/results/final/`: resultados brutos dos 15 cenários experimentais.
+- `experiments/analysis/`: métricas processadas e gráficos.
+
+## Reprodução dos experimentos
+
+As instruções para instalação dos componentes de provisionamento, configuração do ambiente e execução dos testes de carga estão disponíveis em [README-experiments.md](experiments/README-experiments.md).
+
+As instruções para reprodução da análise dos resultados e geração dos gráficos estão disponíveis em [README-analysis.md](experiments/README-analysis.md).
+
+A reprodução da análise pode ser realizada localmente a partir dos resultados coletados, sem a necessidade de acesso ao cluster Kubernetes.
